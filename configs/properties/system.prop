@@ -34,11 +34,9 @@ rild.libpath=/vendor/lib64/libril-qc-hal-qmi.so
 ro.telephony.default_network=33,33
 
 # About Phone
-ro.mist.display=1080 x 2400, 120 hz
-ro.mist.battery=4500 mAh
-ro.mist.soc=Snapdragon 8 Gen 2 (4 nm)
-ro.mist.camera=50MP + 10MP + 12MP
-ro.mist.front=32MP
-ro.mist.platform=SM8550-AB
-ro.mist.screen=6.36" AMOLED, HDR10+
-ro.mist.device.name=Xiaomi 13
+ro.infinity.display=1080 x 2400, 120 hz
+ro.infinity.battery=4500 mAh
+ro.infinity.camera=50MP + 10MP + 12MP
+ro.infinity.screen=6.36" AMOLED, HDR10+
+ro.product.marketname=Xiaomi 13
+ro.infinity.soc=Snapdragon 8 Gen 2
