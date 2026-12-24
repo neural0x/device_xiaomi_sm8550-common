@@ -1,10 +1,9 @@
-# Dalvik
-dalvik.vm.dex2oat64.enabled=true
-dalvik.vm.heapsize=36m
-dev.pm.dyn_samplingrate=1
+# CameraX
+ro.camerax.extensions.enabled=true
 
 # HWUI
-debug.hwui.skia_atrace_enabled=false
+debug.hwui.skia_tracing_enabled=false
+debug.hwui.skia_use_perfetto_track_events=false
 ro.hwui.drop_shadow_cache_size=6
 ro.hwui.gradient_cache_size=1
 ro.hwui.layer_cache_size=48
@@ -23,22 +22,18 @@ persist.dbg.vt_avail_ovr=1
 persist.dbg.wfc_avail_ovr=1
 
 # Media
-media.settings.xml=/odm/etc/media_profiles_kalama.xml
-
-# QEMU
-qemu.hw.mainkeys=0
+media.settings.xml?=/odm/etc/media_profiles_kalama.xml
 
 # RIL
 ril.subscription.types=NV,RUIM
 rild.libpath=/vendor/lib64/libril-qc-hal-qmi.so
-ro.telephony.default_network=33,33
 
 # About Phone
-ro.mist.display=1080 x 2400, 120 hz
 ro.mist.battery=4500 mAh
-ro.mist.soc=Snapdragon 8 Gen 2 (4 nm)
 ro.mist.camera=50MP + 10MP + 12MP
+ro.mist.device.name=Xiaomi 13
+ro.mist.display=1080 x 2400, 120 hz
 ro.mist.front=32MP
 ro.mist.platform=SM8550-AB
 ro.mist.screen=6.36" AMOLED, HDR10+
-ro.mist.device.name=Xiaomi 13
+ro.mist.soc=Snapdragon 8 Gen 2 (4 nm)
